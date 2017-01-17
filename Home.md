@@ -1,1 +1,2 @@
 ### ShareCar UEM
+ShareCar UEM es una aplicación móvil cuya utilidad es conectar conductores con plazas libres en sus vehiculos con viajeros.
